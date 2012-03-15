@@ -37,6 +37,9 @@
 ### alipay.http -1.1
 * module.exports = alipay.http.core 直接把暴漏到全局的core接口直接赋值给exports即可.
 * 对arale.http模块的全局引用改为require引用, 这个也需要在仔细测试
+
+### alipay.localstorate-1.0 [demo](http://assets.dev.alipay.net/ar/demo/alipay.localstorage-2.0-SNAPSHOT.html)
+* 改动点比较简单, 就是把相关接口抽取出来
 ## 组件升级改动点
 
 ### aralex.base-1.1
