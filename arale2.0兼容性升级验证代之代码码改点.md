@@ -2,25 +2,25 @@
 * 目前的改动完全是以兼容现有代码为前提, 所以有些地方可能看着不太规范. 本次改造的主要目的就是期望能把当前代码快速切换到arale2.0运行环境中, 并让用户可以通过2种方式来使用改造后的模块(原有的全局变量引用方式, 和标准模块引用方式).
 * 模块后面的版本是对应的是改造的tag版本. 目前所有改造后的模块的版本都为2.0-SNAPSHOT.
 
-### arale.base
+### arale.base-1.1
 * module函数增加context参数, 我们可以用来把接口暴漏到exports中, 而不是全局变量中
 * 我们通过打包一个exports.js文件把arale中的接口暴露出去
 
-### arale.class
+### arale.class-1.0
 * declare函数最后增加return. 给后续用来把返回的值赋值给exports
 
-### arale.string, arale.array, arale.hash, arale.date, arale.number, arale.uri, arale.md5, arale.tmpl
+### arale.string-1.0, arale.array-1.1, arale.hash-1.0, arale.date-1.0, arale.number-1.0, arale.uri-1.0, arale.md5-1.0, arale.tmpl-1.0
 * 这些都比较类似, 把构造函数直接赋值给module.exports
 
-### arale.cookie [demo](http://assets.dev.alipay.net/ar/demo/arale.cookie-2.0-SNAPSHOT.html)
+### arale.cookie-1.0 [demo](http://assets.dev.alipay.net/ar/demo/arale.cookie-2.0-SNAPSHOT.html)
 1. 这个改动点, 有点多, 但是不复杂
 
-### arale.event [demo](http://assets.dev.alipay.net/ar/demo/arale.sloader-2.0-SNAPSHOT.html)
+### arale.event-1.1 [demo](http://assets.dev.alipay.net/ar/demo/arale.sloader-2.0-SNAPSHOT.html)
 1. 把module函数传递的参数改为赋值到exports中, 然后自后在把exports的值暴漏到$E, E
 2. 对arale.event等全局变量的依赖, 改为exports. (event.core.js)
 3. domReady对arale.event.core进行了引用, 然后修改了很多. 不过这个方法准备删除, 后续arale.base中提供这个接口
 
-### arale.dom [demo](http://assets.dev.alipay.net/ar/demo/arale.sloader-2.0-SNAPSHOT.html)
+### arale.dom-1.1 [demo](http://assets.dev.alipay.net/ar/demo/arale.sloader-2.0-SNAPSHOT.html)
 1. sizzle.js 通过直接调用arale.dom暴漏出了两个接口filter_, sizzle我们直接把他赋值给exports中就行, 后续在统一的把exports暴漏到$Node中
 2. sizzle.js中直接访问$Node, 而$Node
 3. sizzle.js中声明了 $D, $Node, 作为局部变量, 然后在dom.js,和node.js执行完毕后, 会对这两个赋值
