@@ -24,10 +24,10 @@
 5. 由于在dom中有一个为了方便dom对象绑定事件的方法, 所以引用到了arale.event, 但是在arale.event中也用到了arale.dom,所以包含了循环依赖, 而在我们的打包机制中是禁止这种循环依赖的, 所以目前利用$E先执行的时候会污染全局变量, 所以在dom执行的时候, 引用arale.event中的对象是没有问题的.
 6. 把arale.dom中的node.js对event的依赖部分移动到event中, 作为event对arale.dom的增强. 那么只引入dom的话, 如果调用这个方法的话, 我们可以进行提示用户去加载arale.event模块.
 
-### arale.fx-1.1
+### arale.fx-1.1 [demo](http://assets.dev.alipay.net/ar/demo/arale.fx-2.0-SNAPSHOT.html)
 * 改动不复杂, 就是把相应的接口暴露到exports中
 
-### arale.asepect-1.0
+### arale.asepect-1.0 [demo](http://assets.dev.alipay.net/ar/demo/arale.aspect-2.0-SNAPSHOT.html)
 * 改动不复杂, 其中在函数内部通过引用了全局变量来访问模块的接口, 改为内部引用
 
 ### arale.http -1.1[demo](http://assets.dev.alipay.net/ar/demo/arale.http-2.0-SNAPSHOT.html)
