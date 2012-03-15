@@ -1,5 +1,6 @@
-####
-模块后面的版本是对应的tag版本. 目前所有模块的版本都为2.0-SNAPSHOT.
+#### 注意
+* 目前的改动完全是以兼容现有代码为前提, 所以有些地方可能看着不太规范. 本次改造的主要目的就是期望能把当前代码快速切换到arale2.0运行环境中, 并让用户可以通过2种方式来使用改造后的模块(原有的全局变量引用方式, 和标准模块引用方式).
+* 模块后面的版本是对应的是改造的tag版本. 目前所有改造后的模块的版本都为2.0-SNAPSHOT.
 
 ### arale.base
 * module函数增加context参数, 我们可以用来把接口暴漏到exports中, 而不是全局变量中
@@ -46,7 +47,7 @@
 ## 组件升级改动点
 
 ### aralex.base-1.1
-1. view.js文件里面生命了本组件中要到的变量 
+1. .js文件里面生命了本组件中要到的变量 
 ```
 var arale = require('arale.base');
 var declare = require('arale.class');
@@ -55,7 +56,7 @@ var $A = require('arale.array');
 var $Node = require('arale.dom').$Node;
 var $E = require('arale.event');
 ```
-2. View, Widget, TplWidget都通过exports暴露出相应的接口
+2. , Widget, TplWidget都通过exports暴露出相应的接口
 3. 一部分对全局变量的引用改为局部变量的引用(require)
 
 
@@ -104,7 +105,7 @@ var $E = require('arale.event');
 require('arale.dom');
 declare = require('arale.class');
 //@$Loader.css;
-module.exports = declare('aralex.autocomplete.AutoComplete', [aralexBase.TplWidget, aralexBase.View], {
+module.exports = declare('aralex.autocomplete.AutoComplete', [aralexBase.TplWidget, aralexBase.], {
 ```
 
 ### aralex.validator.Validator-1.4 [测试地址](http://assets.dev.alipay.net/ar/demo/aralex.validator.Validator-2.0-SNAPSHOT.html)
@@ -152,7 +153,7 @@ var $A = require('arale.array');
 var $N = require('arale.number');
 var declare = require('arale.class');
 //@$Loader.css
-module.exports = declare('aralex.calendar.Calendar',[aralexBase.TplWidget, aralexBase.View],{
+module.exports = declare('aralex.calendar.Calendar',[aralexBase.TplWidget, aralexBase.],{
 ```
 ### aralex.switchable -1.1
 
