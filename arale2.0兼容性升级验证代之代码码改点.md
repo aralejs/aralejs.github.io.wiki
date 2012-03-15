@@ -1,3 +1,6 @@
+####
+模块后面的版本是对应的tag版本. 目前所有模块的版本都为2.0-SNAPSHOT.
+
 ### arale.base
 * module函数增加context参数, 我们可以用来把接口暴漏到exports中, 而不是全局变量中
 * 我们通过打包一个exports.js文件把arale中的接口暴露出去
