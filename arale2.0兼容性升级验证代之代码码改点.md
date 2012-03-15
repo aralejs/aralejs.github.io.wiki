@@ -30,7 +30,7 @@
 ### arale.asepect-1.0
 * 改动不复杂, 其中在函数内部通过引用了全局变量来访问模块的接口, 改为内部引用
 
-### arale.http -1.1
+### arale.http -1.1[demo](http://assets.dev.alipay.net/ar/demo/arale.http-2.0-SNAPSHOT.html)
 * $Ajax, $Jsonp暴漏到exports中, 对内部对$Ajax和$Jsonp的引用改为对exports上的接口引用
 * 这个还需要更加仔细的测试
 
