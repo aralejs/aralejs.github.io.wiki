@@ -1,5 +1,3 @@
-#JavaScript Style Guide
-
 
 首先应该通过 gjslint 普通模式，通过 alipay/jslint
 
