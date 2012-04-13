@@ -1,3 +1,4 @@
+#JavaScript 编码风格
 
 首先应该通过 gjslint 普通模式，通过 alipay/jslint
 
