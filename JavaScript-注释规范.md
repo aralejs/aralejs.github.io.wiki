@@ -1,4 +1,3 @@
-
 ## 总原则
 
 1. **如无必要，勿增注释。**如果代码本身很清晰，就没必要增加注释。
@@ -73,4 +72,3 @@
     @type - Describe the expected type of a variable's value or the value returned by a function.
     @version - Indicate the release version of this code.
 
-祝使用愉快！
