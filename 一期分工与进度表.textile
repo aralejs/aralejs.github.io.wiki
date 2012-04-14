@@ -77,7 +77,7 @@ h2. 组件分工
 | alipay.countdown | Alipay | 伯阳  | 05-31 | 系分 | |
 
 
-无线 Handy 类库的组件分工："一期组件分工与进度表":https://github.com/alipay/arale/wiki/%E4%B8%80%E6%9C%9F%E5%88%86%E5%B7%A5%E4%B8%8E%E8%BF%9B%E5%BA%A6%E8%A1%A8
+无线 Handy 类库的组件分工："一期组件分工与进度表":https://github.com/alipay/handy/wiki/一期组件分工与进度
 
 
 h2. 二期组件
