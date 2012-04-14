@@ -38,7 +38,7 @@ h3. 组件分工
 | gjslint | Tools |  南伯 | 编码 | |
 | md2html | Tools |  南伯 | 系分 | 将 markdown 转换为 html |
 | docs-build | Tools |  南伯 | 系分 | 生成 arale/docs 下的文件，用 aralejs.org 访问 |
-| maven-plugin | Tools | 康辉 | 系分 | |
+| maven-plugin | Tools | 康辉 | 系分 | 需进一步讨论使用场景，得到需要实现的功能点 |
 | spm | Tools |  玉伯 | 编码 | |
 | alipay.common | Alipay |  贯高 | 系分 | |
 | alipay.xbox | Alipay |  贯高 | 系分 | |
