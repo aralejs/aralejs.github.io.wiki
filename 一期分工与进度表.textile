@@ -18,15 +18,15 @@ h3. 组件分工
 | position | Utilities | 康辉 | 系分 | 可参考 jQueryUI 的 position，以及 YUI3 的 widget-position 等|
 | iframe-shim | Utilities | 贯高 | 系分 | 可参考 MooTools 和 KISSY 的实现 |
 | datalazyload | Utilities | 贯高 | 系分 | 将 KISSY 的实现迁移到 Arale 上 |
-| flash | Utilities | 余化 | 系分 | 可参考 swfobject, YUI3, KISSY 等 |
 | cookie | Utilities | 玉伯 | 系分 | 封装 CommonJS 社区现有的 |
 | json | Utilities | 玉伯 | 系分 | 封装 CommonJS 社区现有的 |
 | backbone | Utilities | 玉伯 | 系分 | 需封装 + 文档 |
 | underscore | Utilities | 玉伯 | 系分 | 需封装 + 文档 |
 | handlebars | Utilities | 玉伯 | 系分 | 需封装 + 文档 |
 | storage | Utilities | 玉伯 | 系分 | 需考虑无线兼容 |
-| placeholder | Utilities | 余化 | 系分 | |
+| flash | Utilities | 余化 | 系分 | 可参考 swfobject, YUI3, KISSY 等 |
 | clipboard | Widgets |  余化 | 系分 | |
+| placeholder | Utilities | 余化 | 系分 | |
 | switchable | Widgets | 玉伯 | 系分 | 包含 Slide, Carousel, Tabs, Accordion. 需考虑无线兼容 |
 | overlay | Widgets | 康辉 | 系分 | 包含 Overlay, Dialog, StatusTip 和 ToolTip. 需考虑无线兼容 |
 | autocomplete | Widgets | 康辉 | 系分 | 可参考 YUI3 的，以及 KISSY 的 suggest |
