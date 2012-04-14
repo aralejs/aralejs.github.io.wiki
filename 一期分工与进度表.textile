@@ -46,5 +46,28 @@ h3. 组件分工
 | alipay.xbox | Alipay |  贯高 | 系分 | |
 | alipay.countdown | Alipay |  伯阳 | 系分 | |
 
+二期组件预期包括：
+
+Utilities
+* async
+* history 
+* aop	 
+* drapdrop 
+* resizable 
+* sortable
+
+Widgets
+* double-calendar
+* month-calendar
+* date-picker
+* word-limit
+* uploader
+* tree
+* datalist
+* tabview
+* charts
+* slider
+* rich-text-editor
+
 
 h3. 其他任务
