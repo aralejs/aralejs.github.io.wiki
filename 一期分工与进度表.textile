@@ -19,7 +19,7 @@ h3. 规范建设
 
 h3. 组件分工
 
-| 组件名 | 类别 | 负责人 | deadline | 进度 | 备注 |
+| 组件名 | 类别 | 负责人 | 预期完成时间 | 进度 | 备注 |
 | seajs | Infrastructure | 玉伯 | 05-18 | 编码 | 根据社区近期反馈，以及 Arale 的需求，开发 v1.2.0 |
 | base | Infrastructure | 玉伯 + 康辉 | 04-27 | 编码 | 包括 class, options, event-target, base. 其中 event-target 由康辉负责 |
 | widget | Infrastructure | 康辉 | 04-27 | 系分 | 参考 YUI3 的 Widget 架构，做简化处理，同时考虑一淘目前的机制 |
