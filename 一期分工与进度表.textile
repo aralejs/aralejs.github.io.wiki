@@ -86,6 +86,16 @@ h2. 组件分工
 无线 Handy 类库的组件分工： "一期组件分工与进度表":https://github.com/alipay/handy/wiki/一期组件分工与进度
 
 
+h2. 协助工具
+
+* Github Code: 代码管理
+* Github Wiki: 可公开的文档
+* Github Issues: 会议记录、问题讨论、bug 反馈
+* JIRA: 任务分配
+* CQ: 项目 bug 管理
+* CF: 不可公开的文档
+
+
 h2. 二期组件
 
 Utilities
