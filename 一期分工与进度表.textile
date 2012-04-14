@@ -40,10 +40,10 @@ h3. 组件分工
 | flash | Utilities | 余化 | 05-18 | 系分 | 可参考 swfobject, YUI3, KISSY 等 |
 | placeholder | Utilities | 余化 | 05-31 | 系分 | |
 | clipboard | Widgets | 余化 | 05-31 | 系分 | |
-| switchable | Widgets | 玉伯 | 05-18 | 系分 | 包含 Slide, Carousel, Tabs, Accordion<br>需考虑无线兼容 |
-| overlay | Widgets | 康辉 | 05-18 | 系分 | 包含 Overlay, Dialog, StatusTip 和 ToolTip<br>需考虑无线兼容 |
+| switchable | Widgets | 玉伯 | 05-31 | 系分 | 包含 Slide, Carousel, Tabs, Accordion<br>需考虑无线兼容 |
+| overlay | Widgets | 康辉 | 05-31 | 系分 | 包含 Overlay, Dialog, StatusTip 和 ToolTip<br>需考虑无线兼容 |
 | autocomplete | Widgets | 康辉 | 05-31 | 系分 | 可参考 YUI3 的，以及 KISSY 的 suggest |
-| dropdown | Widgets | 伯阳 | 05-11 | 系分 | |
+| dropdown | Widgets | 伯阳 | 05-11 | 系分 | 主站导航依赖 |
 | countdown | Widgets | 伯阳 | 05-31 | 系分 | |
 | calendar | Widgets | 偏右 | 05-31 | 系分 |  |
 | validator | Widgets |  南伯 | 05-18 | 系分 | 需考虑无线兼容 |
@@ -56,7 +56,7 @@ h3. 组件分工
 | docs | Documentation | 玉伯 + 南伯 | 06-20 | 系分 | Arale 的总体介绍等文字，官网建设 |
 | alipay.common | Alipay |  贯高 | 05-11 | 系分 | |
 | alipay.xbox | Alipay |  贯高 | 05-31 | 系分 | |
-| alipay.countdown | Alipay | 05-31 | 伯阳 | 系分 | |
+| alipay.countdown | Alipay | 伯阳  | 05-31 | 系分 | |
 
 二期组件预期包括：
 
