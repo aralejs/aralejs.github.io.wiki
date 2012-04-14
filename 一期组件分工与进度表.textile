@@ -1,5 +1,11 @@
 h2. 志远必达项目一期分工
 
+h3. 总体分工
+
+
+h3. 规范等工作
+
+
 h3. 组件分工
 
 | 组件名 | 类别 | 负责人 | 进度 | 备注 |
@@ -20,6 +26,19 @@ h3. 组件分工
 | handlebars | Utilities | 玉伯 | 系分 | 需封装 + 文档 |
 | placeholder | Utilities | 玉伯 | 系分 | |
 | storage | Utilities | 玉伯 | 系分 | 需考虑无线兼容 |
-| overlay | Widgets | 康辉 | 系分 | 包含 Overlay, Dialog, StatusTip 和 ToolTip. 需考虑无线兼容 |
-| dropdown | Widgets | 伯阳 | 系分 | |
+| clipboard | Widgets |  玉伯 | 系分 | 封装 |
 | switchable | Widgets | 玉伯 | 系分 | 包含 Slide, Carousel, Tabs, Accordion. 迁移 KISSY 的，同时加入对无线的支持 |
+| overlay | Widgets | 康辉 | 系分 | 包含 Overlay, Dialog, StatusTip 和 ToolTip. 需考虑无线兼容 |
+| autocomplete | Widgets | 康辉 | 系分 | 可参考 YUI3 的，以及 KISSY 的 suggest |
+| dropdown | Widgets | 伯阳 | 系分 | |
+| countdown | Widgets | 伯阳 | 系分 | |
+| calendar | Widgets | 偏右 | 系分 |  |
+| validator | Widgets |  南伯 | 系分 | 需考虑无线兼容 |
+| cityhint | Widgets |  南伯 | 系分 | |
+| alipay.common | Alipay |  贯高 | 系分 | |
+| alipay.xbox | Alipay |  贯高 | 系分 | |
+| alipay.countdown | Alipay |  伯阳 | 系分 | |
+
+
+h3. 其他任务
+
