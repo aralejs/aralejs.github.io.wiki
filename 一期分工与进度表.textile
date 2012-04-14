@@ -1,4 +1,3 @@
-
 h2. 总体说明
 
 人员分工：
@@ -56,7 +55,7 @@ h2. 组件分工
 | countdown | Widgets | 伯阳 | 05-31 | 系分 | |
 | calendar | Widgets | 偏右 | 05-31 | 系分 |  |
 | validator | Widgets |  南伯 | 05-18 | 系分 | 需考虑无线兼容 |
-| cityhint | Widgets |  南伯 | 05-18 | 系分 | |
+| cityhint | Widgets |  南伯 | 05-31 | 系分 | |
 | maven-plugin | Tools | 康辉 | 05-31 | 系分 | 需进一步讨论使用场景，得到需要实现的功能点 |
 | gjslint | Tools |  南伯 | 04-27 | 编码 | |
 | md2html | Tools |  南伯 | 05-18 | 系分 | 将 markdown 转换为 html |
