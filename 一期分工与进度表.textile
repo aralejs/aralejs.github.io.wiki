@@ -21,12 +21,12 @@ h3. 组件分工
 
 | 组件名 | 类别 | 负责人 | 预期完成时间 | 进度 | 备注 |
 | seajs | Infrastructure | 玉伯 | 05-18 | 编码 | 根据社区近期反馈，以及 Arale 的需求，开发 v1.2.0 |
-| base | Infrastructure | 玉伯 + 康辉 | 04-27 | 编码 | <p>包括 class, options, event-target, base<br>其中 event-target 由康辉负责</p> |
-| widget | Infrastructure | 康辉 | 04-27 | 系分 | <p>参考 YUI3 的 Widget 架构，做简化处理<br>同时考虑一淘目前的机制</p> |
+| base | Infrastructure | 玉伯 + 康辉 | 04-27 | 编码 | 包括 class, options, event-target, base<br>其中 event-target 由康辉负责 |
+| widget | Infrastructure | 康辉 | 04-27 | 系分 | 参考 YUI3 的 Widget 架构，做简化处理<br>同时考虑一淘目前的机制 |
 | jquery | Infrastructure | 玉伯 | 04-27 | 已完成 | |
 | zepto | Infrastructure | 玉伯 | 04-27 | 已完成 | Zepto v1.0 目前 RC 阶段，需保持跟进 |
 | date | Utilities | 偏右 | 05-18 | 系分 | |
-| position | Utilities | 康辉 | 05-18 | 系分 | 可参考 jQueryUI 的 position，以及 YUI3 的 widget-position 等|
+| position | Utilities | 康辉 | 05-18 | 系分 | 可参考 jQueryUI 的 position<br>以及 YUI3 的 widget-position 等|
 | iframe-shim | Utilities | 贯高 | 05-18 | 系分 | 可参考 MooTools 和 KISSY 的实现 |
 | datalazyload | Utilities | 贯高 | 05-31 | 系分 | 将 KISSY 的实现迁移到 Arale 上 |
 | console | Utilities | 贯高 | 05-31 | 系分 | 调试用，比如可以在 IE 下加载 firebug-lite |
@@ -40,8 +40,8 @@ h3. 组件分工
 | flash | Utilities | 余化 | 05-18 | 系分 | 可参考 swfobject, YUI3, KISSY 等 |
 | placeholder | Utilities | 余化 | 05-31 | 系分 | |
 | clipboard | Widgets | 余化 | 05-31 | 系分 | |
-| switchable | Widgets | 玉伯 | 05-18 | 系分 | 包含 Slide, Carousel, Tabs, Accordion. 需考虑无线兼容 |
-| overlay | Widgets | 康辉 | 05-18 | 系分 | 包含 Overlay, Dialog, StatusTip 和 ToolTip. 需考虑无线兼容 |
+| switchable | Widgets | 玉伯 | 05-18 | 系分 | 包含 Slide, Carousel, Tabs, Accordion<br>需考虑无线兼容 |
+| overlay | Widgets | 康辉 | 05-18 | 系分 | 包含 Overlay, Dialog, StatusTip 和 ToolTip<br>需考虑无线兼容 |
 | autocomplete | Widgets | 康辉 | 05-31 | 系分 | 可参考 YUI3 的，以及 KISSY 的 suggest |
 | dropdown | Widgets | 伯阳 | 05-11 | 系分 | |
 | countdown | Widgets | 伯阳 | 05-31 | 系分 | |
@@ -51,7 +51,7 @@ h3. 组件分工
 | maven-plugin | Tools | 康辉 | 05-31 | 系分 | 需进一步讨论使用场景，得到需要实现的功能点 |
 | gjslint | Tools |  南伯 | 04-27 | 编码 | |
 | md2html | Tools |  南伯 | 05-18 | 系分 | 将 markdown 转换为 html |
-| docs-build | Tools |  南伯 | 05-31 | 系分 | 生成 arale/docs 下的文件，用 aralejs.org 访问 |
+| docs-build | Tools |  南伯 | 05-31 | 系分 | 生成 arale/docs 下的组件说明文件 |
 | spm | Tools |  玉伯 | 05-18 | 编码 | |
 | docs | Documentation | 玉伯 + 南伯 | 06-20 | 系分 | Arale 的总体介绍等文字，官网建设 |
 | alipay.common | Alipay |  贯高 | 05-11 | 系分 | |
