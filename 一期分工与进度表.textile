@@ -18,12 +18,14 @@ h3. 组件分工
 | position | Utilities | 康辉 | 系分 | 可参考 jQueryUI 的 position，以及 YUI3 的 widget-position 等|
 | iframe-shim | Utilities | 贯高 | 系分 | 可参考 MooTools 和 KISSY 的实现 |
 | datalazyload | Utilities | 贯高 | 系分 | 将 KISSY 的实现迁移到 Arale 上 |
+| console | Utilities | 贯高 | 系分 | 调试用，比如可以在 IE 下加载 firebug-lite |
 | cookie | Utilities | 玉伯 | 系分 | 封装 CommonJS 社区现有的 |
 | json | Utilities | 玉伯 | 系分 | 封装 CommonJS 社区现有的 |
 | backbone | Utilities | 玉伯 | 系分 | 需封装 + 文档 |
 | underscore | Utilities | 玉伯 | 系分 | 需封装 + 文档 |
 | handlebars | Utilities | 玉伯 | 系分 | 需封装 + 文档 |
 | storage | Utilities | 玉伯 | 系分 | 需考虑无线兼容 |
+| jasmine | Utilities | 玉伯 | 已完成 |  |
 | flash | Utilities | 余化 | 系分 | 可参考 swfobject, YUI3, KISSY 等 |
 | placeholder | Utilities | 余化 | 系分 | |
 | clipboard | Widgets |  余化 | 系分 | |
