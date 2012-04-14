@@ -1,51 +1,62 @@
 h2. 志远必达项目一期分工
 
-h3. 总体分工
+h3. 总体说明
 
 
-h3. 规范等工作
+项目关键里程碑：
+
+| 里程碑 | 时间点 |
+| 立项通过 | 2012.04.12 |
+| PRD 评审 + 确定分工 | 2012.04.16 |
+| 系分评审 + kickoff | 2012.04.25 |
+| 组件全部开发完成 | 2012.05.31 |
+| 主站导航项目交付测试 | 2012.05.23 |
+| Arale 2.0 发布上线 | 2012.06.20 |
+| 项目总结 | 2012.06.29 |
+
+h3. 规范建设
 
 
 h3. 组件分工
 
-| 组件名 | 类别 | 负责人 | 进度 | 备注 |
-| seajs | Infrastructure | 玉伯 | 编码 | 根据社区近期反馈，以及 Arale 的需求，开发 v1.2.0 |
-| base | Infrastructure | 玉伯 + 康辉 | 编码 | 包括 class, options, event-target, base. 其中 event-target 由康辉负责 |
-| widget | Infrastructure | 康辉 | 系分 | 参考 YUI3 的 Widget 架构，做简化处理，同时考虑一淘目前的机制 |
-| jquery | Infrastructure | 玉伯 | 已完成 | |
-| zepto | Infrastructure | 玉伯 | 已完成 | Zepto v1.0 目前 RC 阶段，需保持跟进 |
-| date | Utilities | 偏右 | 系分 | |
-| position | Utilities | 康辉 | 系分 | 可参考 jQueryUI 的 position，以及 YUI3 的 widget-position 等|
-| iframe-shim | Utilities | 贯高 | 系分 | 可参考 MooTools 和 KISSY 的实现 |
-| datalazyload | Utilities | 贯高 | 系分 | 将 KISSY 的实现迁移到 Arale 上 |
-| console | Utilities | 贯高 | 系分 | 调试用，比如可以在 IE 下加载 firebug-lite |
-| cookie | Utilities | 玉伯 | 系分 | 封装 CommonJS 社区现有的 |
-| json | Utilities | 玉伯 | 系分 | 封装 CommonJS 社区现有的 |
-| backbone | Utilities | 玉伯 | 系分 | 需封装 + 文档 |
-| underscore | Utilities | 玉伯 | 系分 | 需封装 + 文档 |
-| handlebars | Utilities | 玉伯 | 系分 | 需封装 + 文档 |
-| storage | Utilities | 玉伯 | 系分 | 需考虑无线兼容 |
-| jasmine | Utilities | 玉伯 | 已完成 |  |
-| flash | Utilities | 余化 | 系分 | 可参考 swfobject, YUI3, KISSY 等 |
-| placeholder | Utilities | 余化 | 系分 | |
-| clipboard | Widgets |  余化 | 系分 | |
-| switchable | Widgets | 玉伯 | 系分 | 包含 Slide, Carousel, Tabs, Accordion. 需考虑无线兼容 |
-| overlay | Widgets | 康辉 | 系分 | 包含 Overlay, Dialog, StatusTip 和 ToolTip. 需考虑无线兼容 |
-| autocomplete | Widgets | 康辉 | 系分 | 可参考 YUI3 的，以及 KISSY 的 suggest |
-| dropdown | Widgets | 伯阳 | 系分 | |
-| countdown | Widgets | 伯阳 | 系分 | |
-| calendar | Widgets | 偏右 | 系分 |  |
-| validator | Widgets |  南伯 | 系分 | 需考虑无线兼容 |
-| cityhint | Widgets |  南伯 | 系分 | |
-| maven-plugin | Tools | 康辉 | 系分 | 需进一步讨论使用场景，得到需要实现的功能点 |
-| gjslint | Tools |  南伯 | 编码 | |
-| md2html | Tools |  南伯 | 系分 | 将 markdown 转换为 html |
-| docs-build | Tools |  南伯 | 系分 | 生成 arale/docs 下的文件，用 aralejs.org 访问 |
-| spm | Tools |  玉伯 | 编码 | |
-| docs | Documentation |  玉伯 + 南伯 | 系分 | Arale 的总体介绍等文字，官网建设 |
-| alipay.common | Alipay |  贯高 | 系分 | |
-| alipay.xbox | Alipay |  贯高 | 系分 | |
-| alipay.countdown | Alipay |  伯阳 | 系分 | |
+| 组件名 | 类别 | 负责人 | 预期完成时间 | 进度 | 备注 |
+| seajs | Infrastructure | 玉伯 | 05.18 | 编码 | 根据社区近期反馈，以及 Arale 的需求，开发 v1.2.0 |
+| base | Infrastructure | 玉伯 + 康辉 | 04.27 | 编码 | 包括 class, options, event-target, base. 其中 event-target 由康辉负责 |
+| widget | Infrastructure | 康辉 | 04.27 | 系分 | 参考 YUI3 的 Widget 架构，做简化处理，同时考虑一淘目前的机制 |
+| jquery | Infrastructure | 玉伯 | 04.27 | 已完成 | |
+| zepto | Infrastructure | 玉伯 | 04.27 | 已完成 | Zepto v1.0 目前 RC 阶段，需保持跟进 |
+| date | Utilities | 偏右 | 05.18 | 系分 | |
+| position | Utilities | 康辉 | 05.18 | 系分 | 可参考 jQueryUI 的 position，以及 YUI3 的 widget-position 等|
+| iframe-shim | Utilities | 贯高 | 05.18 | 系分 | 可参考 MooTools 和 KISSY 的实现 |
+| datalazyload | Utilities | 贯高 | 05.31 | 系分 | 将 KISSY 的实现迁移到 Arale 上 |
+| console | Utilities | 贯高 | 05.31 | 系分 | 调试用，比如可以在 IE 下加载 firebug-lite |
+| cookie | Utilities | 玉伯 | 04.27 | 系分 | 封装 CommonJS 社区现有的 |
+| json | Utilities | 玉伯 | 04.27 | 系分 | 封装 CommonJS 社区现有的 |
+| backbone | Utilities | 玉伯 | 05.18 | 系分 | 需封装 + 文档 |
+| underscore | Utilities | 玉伯 | 04.27 | 系分 | 需封装 + 文档 |
+| handlebars | Utilities | 玉伯 | 05.18 | 系分 | 需封装 + 文档 |
+| storage | Utilities | 玉伯 | 05.18 | 系分 | 需考虑无线兼容 |
+| jasmine | Utilities | 玉伯 | 04.27 | 已完成 |  |
+| flash | Utilities | 余化 | 05.18 | 系分 | 可参考 swfobject, YUI3, KISSY 等 |
+| placeholder | Utilities | 余化 | 05.31 | 系分 | |
+| clipboard | Widgets | 余化 | 05.31 | 系分 | |
+| switchable | Widgets | 玉伯 | 05.18 | 系分 | 包含 Slide, Carousel, Tabs, Accordion. 需考虑无线兼容 |
+| overlay | Widgets | 康辉 | 05.18 | 系分 | 包含 Overlay, Dialog, StatusTip 和 ToolTip. 需考虑无线兼容 |
+| autocomplete | Widgets | 康辉 | 05.31 | 系分 | 可参考 YUI3 的，以及 KISSY 的 suggest |
+| dropdown | Widgets | 伯阳 | 05.11 | 系分 | |
+| countdown | Widgets | 伯阳 | 05.31 | 系分 | |
+| calendar | Widgets | 偏右 | 05.31 | 系分 |  |
+| validator | Widgets |  南伯 | 05.18 | 系分 | 需考虑无线兼容 |
+| cityhint | Widgets |  南伯 | 05.18 | 系分 | |
+| maven-plugin | Tools | 康辉 | 05.31 | 系分 | 需进一步讨论使用场景，得到需要实现的功能点 |
+| gjslint | Tools |  南伯 | 04.27 | 编码 | |
+| md2html | Tools |  南伯 | 05.18 | 系分 | 将 markdown 转换为 html |
+| docs-build | Tools |  南伯 | 05.31 | 系分 | 生成 arale/docs 下的文件，用 aralejs.org 访问 |
+| spm | Tools |  玉伯 | 05.18 | 编码 | |
+| docs | Documentation | 06.20 | 玉伯 + 南伯 | 系分 | Arale 的总体介绍等文字，官网建设 |
+| alipay.common | Alipay |  贯高 | 05.11 | 系分 | |
+| alipay.xbox | Alipay |  贯高 | 05.31 | 系分 | |
+| alipay.countdown | Alipay | 05.31 | 伯阳 | 系分 | |
 
 二期组件预期包括：
 
