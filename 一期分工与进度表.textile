@@ -69,5 +69,3 @@ Widgets
 * slider
 * rich-text-editor
 
-
-h3. 其他任务
