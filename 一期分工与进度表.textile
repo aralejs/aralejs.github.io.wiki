@@ -36,6 +36,7 @@ h3. 组件分工
 | validator | Widgets |  南伯 | 系分 | 需考虑无线兼容 |
 | cityhint | Widgets |  南伯 | 系分 | |
 | gjslint | Tools |  南伯 | 编码 | |
+| md2html | Tools |  南伯 | 系分 | |
 | maven-plugin | Tools | 康辉 | 系分 | |
 | spm | Tools |  玉伯 | 编码 | |
 | alipay.common | Alipay |  贯高 | 系分 | |
