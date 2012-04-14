@@ -26,7 +26,7 @@ h3. 组件分工
 | handlebars | Utilities | 玉伯 | 系分 | 需封装 + 文档 |
 | placeholder | Utilities | 余化 | 系分 | |
 | storage | Utilities | 玉伯 | 系分 | 需考虑无线兼容 |
-| clipboard | Widgets |  玉伯 | 系分 | 封装 |
+| clipboard | Widgets |  余化 | 系分 | |
 | switchable | Widgets | 玉伯 | 系分 | 包含 Slide, Carousel, Tabs, Accordion. 需考虑无线兼容 |
 | overlay | Widgets | 康辉 | 系分 | 包含 Overlay, Dialog, StatusTip 和 ToolTip. 需考虑无线兼容 |
 | autocomplete | Widgets | 余化 | 系分 | 可参考 YUI3 的，以及 KISSY 的 suggest |
