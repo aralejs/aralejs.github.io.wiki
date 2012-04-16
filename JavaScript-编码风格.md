@@ -100,17 +100,21 @@ var x=y+z
 
 好
 
-	{
-		a: 'short',
-		looooongname: 'long'
-	}
+```
+{
+    a: 'short',
+    looooongname: 'long'
+}
+```
 
 坏
 
-	{
-		a			: 'short',
-		looooongname: 'long'
-	}
+```
+{
+    a:            'short',
+    looooongname: 'long'
+}
+```
 
 
 （南伯继续完善中）
