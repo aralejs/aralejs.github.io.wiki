@@ -84,7 +84,7 @@ h2. 组件分工
 | 主站导航改造 | Projects | 伯阳 + 贯高  | 05-23 | | |
 
 
-无线 Handy 类库的组件分工： "Handy 一期组件分工与进度表":https://github.com/alipay/handy/wiki/Handy 一期组件分工与进度
+无线 Handy 类库的组件分工： "一期组件分工与进度表":https://github.com/alipay/handy/wiki/一期组件分工与进度
 
 
 h2. 协助工具
