@@ -78,10 +78,9 @@ h2. 组件分工
 | docs-build | Tools |  南伯 | 05-31 | 系分 | 生成 arale/docs 下的组件说明文件 |
 | spm | Tools |  玉伯 | 05-18 | 编码 | |
 | docs | Documentation | 玉伯 + 南伯 | 06-20 | 系分 | Arale 的总体介绍等文字，官网建设 |
-| alipay.common | Alipay |  贯高 | 05-11 | 系分 | |
 | alipay.xbox | Alipay |  贯高 | 05-31 | 系分 | |
 | alipay.countdown | Alipay | 伯阳  | 05-31 | 系分 | |
-| 主站导航改造 | Projects | 伯阳 + 贯高  | 05-23 | | |
+| alipay.common.v1 | Alipay | 伯阳 + 贯高  | 05-23 | | |
 
 
 无线 Handy 类库的组件分工： "一期组件分工与进度表":https://github.com/alipay/handy/wiki/一期组件分工与进度
