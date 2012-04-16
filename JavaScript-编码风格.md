@@ -1,4 +1,3 @@
-
 ***
 
 **首先必须通过 `arale/tools/gjslint` 普通模式校验。** 通不过的，不允许提交到 Git 库。
@@ -82,5 +81,36 @@ if (foo) …;
 
 1. 常量 UPPERCASE_WORD
 2. 变量 camelName
+
+##空格
+
+###操作符之间需要空格
+
+好
+
+```
+var x = y + z
+```
+
+坏
+
+```
+var x=y+z
+```
+
+好
+
+	{
+		a: 'short',
+		looooongname: 'long'
+	}
+
+坏
+
+	{
+		a			: 'short',
+		looooongname: 'long'
+	}
+
 
 （南伯继续完善中）
