@@ -46,7 +46,7 @@ h2. 组件分工
 | seajs | Infrastructure | 玉伯 | 05-18 | 编码 | 根据社区近期反馈，以及 Arale 的需求，开发 v1.2.0 |
 | base | Infrastructure | 玉伯 + 康辉 | 04-27 | 编码 | 包括 class, options, event-target, base<br>其中 event-target 由康辉负责 |
 | widget | Infrastructure | 康辉 | 04-27 | 系分 | 参考 YUI3 的 Widget 架构，做简化处理<br>同时考虑一淘目前的机制 |
-| data-api | Infrastructure | 玉伯 | 04-27 | 系分 | 参考 Bootstrap 和 Dojo 的 机制<br>考虑是否可能由底层自动支持 |
+| data-api | Infrastructure | 玉伯 + 康辉 | 04-27 | 系分 | 参考 Bootstrap 和 Dojo 的 机制<br>考虑是否可能由底层自动支持 |
 | jquery | Infrastructure | 玉伯 | 04-27 | 已完成 | |
 | zepto | Infrastructure | 玉伯 | 04-27 | 已完成 | Zepto v1.0 目前 RC 阶段，需保持跟进 |
 | date | Utilities | 偏右 | 05-18 | 系分 | |
@@ -70,7 +70,7 @@ h2. 组件分工
 | dropdown | Widgets | 伯阳 | 05-11 | 系分 | 主站导航依赖 |
 | countdown | Widgets | 伯阳 | 05-31 | 系分 | |
 | calendar | Widgets | 偏右 | 05-31 | 系分 |  |
-| validator | Widgets | 康辉 | 05-18 | 系分 | 需考虑无线兼容 |
+| validator | Widgets | 余化 | 05-18 | 系分 | 需考虑无线兼容 |
 | cityhint | Widgets |  余化 | 05-31 | 系分 | |
 | maven-plugin | Tools | 康辉 | 05-31 | 系分 | 需进一步讨论使用场景，得到需要实现的功能点 |
 | gjslint | Tools |  南伯 | 04-27 | 编码 | |
