@@ -81,6 +81,7 @@ if (foo) …;
 
 1. 常量 UPPERCASE_WORD
 2. 变量 camelName
+3. 类名 CamelName
 
 ##空格
 
@@ -113,7 +114,7 @@ var x=y+z
 
 ```
 {
-    a:            'short',
+    a           : 'short',
     looooongname: 'long'
 }
 ```
