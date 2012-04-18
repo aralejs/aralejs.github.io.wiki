@@ -12,4 +12,4 @@
 * [[JavaScript 编码风格]]
 * [[JavaScript 注释规范]]
 * [[README.md 与 HISTORY.md 书写规范]]
-
+* [[demo规范]]
