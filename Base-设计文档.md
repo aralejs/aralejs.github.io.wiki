@@ -11,6 +11,10 @@ define(function(require, exports, module) {
   var SomeUtil = Base.extend({
     initialize: function() {
       // ...
+    },
+
+    doSomething: function() {
+      // ...
     }
   });
 
@@ -18,20 +22,18 @@ define(function(require, exports, module) {
 });
 ````
 
-使用：
+使用方式：
 
 ````
 define(function(require, exports, module) {
   var SomeUtil = require('someutil');
 
-  var someutil = new SomeUtil(...);
+  var someutil = new SomeUtil();
   someutil.doSomething();
 
   // ...
 });
 ````
-
-
 
 
 ## API 设计
