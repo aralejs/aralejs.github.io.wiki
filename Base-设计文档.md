@@ -22,7 +22,7 @@ define(function(require, exports, module) {
 });
 ````
 
-使用方式：
+some-module.js：
 
 ````
 define(function(require, exports, module) {
