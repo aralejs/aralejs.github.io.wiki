@@ -197,7 +197,8 @@ define(function(require, exports, module) {
 1. http://mootools.net/docs/core/Class/
 
 
-## 开发计划
+## 时间
 
-- 第一版：04.26 - 04.28
-- 文档等：05.02 - 05.04
+- 开始时间：04.26
+- 基本可用：05.02
+- 全部完成：05.11
