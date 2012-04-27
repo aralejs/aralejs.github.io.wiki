@@ -1,6 +1,6 @@
 ## 使用场景
 
-对于 Utility 类，如果有状态，并且需要实例化后才能使用时，推荐基于 Base 来实现。比如：
+对于工具（Utility）类，如果有状态，并且需要实例化后才能使用时，推荐基于 Base 来实现。比如：
 
 some-util.js:
 
@@ -38,145 +38,163 @@ define(function(require, exports, module) {
 
 ## API 设计
 
-base 组件包含三个文件：
+Base 组件包含三个模块：
 
 ````
-class.js  -- 提供 OOP
-observable.js -- 事件
-optionable.js  -- 选项
-base.js
+class.js    -- 提供 OOP 支持
+events.js   -- 提供事件方法
+options.js  -- 提供选项方法
+base.js     -- Base 基类
 ````
 
-最常见的使用方式：
-
-Switchable.js:
+提供的 API 如下：
 
 ````
-define(function(require, exports, module) {
+// class.js 提供：
+var A = Class.create({
+  inherits: B, // 指明继承
+  implements: [C, D] // 指明混入
+  initialize: function() {  // 初始化方法
+    this.superclass // 等价 B.prototype
+  }
+}, staticProperties);
 
-    var Base = require('base');
+A.extend(properties, staticProperties);
+A.implement({ ... });
 
-    var Switchable = Base.extend({
-
-        options: {
-            zIndex: 9999,
-            size: {
-                 width: 300,
-                 height: 400
-            }
-        },
-
-        initialize: function(options) {
-            this.setOptions(options);
-        },
-
-       show: function() {
-           ...
-       }
-  });
-
- module.exports = Switchable;
+// events.js 提供：
+var A = Class.create({
+  implements: Events
 });
+
+A.on
+A.off
+A.trigger
+A.once
+A.offAll
+
+// options.js 提供：
+var A = Class.create({
+  implements: Options
+  options: { ... }
+  initialize: function(options) {
+    this.setOptions(options);
+  }
+});
+
+// base.js 是将上面的功能都打包在一起：
+var Base = Class.create({
+  implements: [Events, Options]
+});
+
 ````
 
+### 最常见的使用方式
 
-Carousel.js:
+假设直接基于 Base 来开发 Switchable 组件（实际上应该基于 Widget 组件来开发）。
+
+switchable.js:
 
 ````
 define(function(require, exports, module) {
+  var Base = require('base');
 
-    var Switchable = require('./switchable');
+  var Switchable = Base.extend({
+      options: {
+        triggerType: 'mouse',
+        delay: 1,  
+        activeIndex: 0
+      },
 
-    var Carousel = Switchable.extend({
+      initialize: function(options) {
+        this.setOptions(options);
+      },
 
-        implements: ['XXable']
-
-        options: {
-            closeBtn: true,
-            size: {
-                 width: 800,
-                 height: 600
-            }
-        },
-
-        initialize: function(options) {
-            this.superclass.initialize.apply(this, arguments);
-
-            this.setOptions(options);
-        },
-
-       setContent: function() {
-           ...
-       }
-  }, staticProperties);
-
-
-   // Carousel.__meta  {  id, deps }
-
-  // 还可以通过 implement 添加 instance 属性
-  Carousel.implement({
-
-      loadContent: function() {
+      switchTo: function() {
+        // ...
       }
-
   });
 
-  
- module.exports = Carousel;
+  module.exports = Switchable;
 });
 ````
 
-
-使用实例：
+carousel.js:
 
 ````
 define(function(require, exports, module) {
+  var Switchable = require('./switchable');
+  var Circular = require('./circular');
 
+  var Carousel = Switchable.extend({
+      implements: Circular,
+
+      options: {
+        circular: true
+      },
+
+      initialize: function(options) {
+        this.superclass.initialize.apply(this, arguments);
+        this.setOptions(options);
+      },
+
+      doSomething: function() {
+        // ...
+      }
+  });
+  
+  module.exports = Carousel;
+});
+````
+
+通过上面的方式，实现 Carousel 组件后，使用起来就很简单了：
+
+````
+define(function(require, exports, module) {
    var Carousel = require('carousel');
 
-   var carousel = new Carousel(...);
-
-
-
+   var carousel = new Carousel(options);
+   // ...
 });
 ````
 
-XX.js:
+### 直接基于 Class 来创建类：
+
+dog.js:
 
 ````
 define(function(require, exports, module) {
+  var Base = require('base');
+  var Class = Base.Class;
+  var Animal = require('./animal.js');
+     
+  var Dog = Class.create({
+      inherits: Animal,
+      implements: Base.Events,
+         
+      initialize: function() {
+      },
 
-    var Base = require('base');
-
-    var XX = Base.Class.create({
-
-         inherits: YY,
-         implements: Base.Observable,
-      
-         initialize: fn
-
+      doSomething: function() {
+      }
     });
 
-    XX.extend / implement
-
+  module.exports = Dog;
 });
 
 ````
 
 
 
+## 依赖
 
-
-## 组件依赖
-
-无
+仅依赖 sea.js
 
 
 ## 参考
 
 1. http://yuilibrary.com/yui/docs/guides/
 1. http://mootools.net/docs/core/Class/
-
 
 
 ## 开发计划
