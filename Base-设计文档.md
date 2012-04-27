@@ -4,7 +4,7 @@
 
 some-util.js:
 
-````javascript
+````js
 define(function(require, exports, module) {
   var Base = require('base');
 
@@ -20,7 +20,7 @@ define(function(require, exports, module) {
 
 使用：
 
-````javascript
+````js
 define(function(require, exports, module) {
   var SomeUtil = require('someutil');
 
