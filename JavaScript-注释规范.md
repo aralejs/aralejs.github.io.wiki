@@ -32,6 +32,7 @@ init: function(selector, context, rootjQuery) {
 ```js
 // 借鉴自 https://github.com/jquery/jquery/blob/master/src/core.js
 function ready() {
+    ...
 }
 ```
 
