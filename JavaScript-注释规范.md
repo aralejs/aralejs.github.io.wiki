@@ -9,7 +9,6 @@
 1. 涉及较复杂的逻辑，直接看代码，很难一目了然时。
 
 2. 有借鉴第三方代码，需要说明时：
-
 ```js
 // 借鉴自 https://github.com/jquery/jquery/blob/master/src/core.js
 function ready() {
