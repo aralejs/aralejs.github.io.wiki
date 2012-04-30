@@ -54,7 +54,7 @@ function ready() {
  */
 ```
 
-有多个 `author` 或 `contributors` 时，用逗号加空格添加到后面就好：
+有多个 `author` 或 `contributors` 时，用逗号和空格分隔就好：
 
 ```js
 /**
