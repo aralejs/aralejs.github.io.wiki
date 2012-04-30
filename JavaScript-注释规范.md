@@ -37,6 +37,33 @@ function ready() {
 ```
 
 
+## 文件注释
+
+每个源码文件的开头，推荐写上作者名称，比如：
+
+```js
+/* @author 玉伯 <lifesinger@gmail.com> */
+```
+
+如果某个模块最初不是你开发，但后续做出了大量贡献时，可以添加到 `contributors` 上：
+
+```js
+/**
+ * @author 玉伯 <lifesinger@gmail.com>
+ * @contributors John Resig <jresig@gmail.com> 
+ */
+```
+
+有多个 `author` 或 `contributors` 时，用逗号加空格添加到后面就好：
+
+```js
+/**
+ * @contributors John Resig <jresig@gmail.com>, 玉伯 <lifesinger@gmail.com>
+ */
+```
+
+
+
 ##  注释书写规范
 
 1. 尽量用中文，除非用英文才能更清晰的表达出来。
@@ -48,4 +75,3 @@ function ready() {
 ## JSDoc 注释规范
 
 - 当确定需要给类、方法、属性添加标准注释时，请遵循 [JSDoc 规范](http://code.google.com/p/jsdoc-toolkit/w/list)。
-
