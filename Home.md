@@ -7,4 +7,4 @@
 * [[JavaScript 编码风格]]
 * [[JavaScript 注释规范]]
 * [[文档书写规范]]
-* [[demo 规范]]
+* [[Examples 规范]]
