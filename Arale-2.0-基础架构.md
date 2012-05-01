@@ -15,7 +15,7 @@ Arale 2.0 的整体内容包括四部分：
 
 ## Module System
 
-其中模块系统（Module System）约定了所有模块必须遵循的基本规范。在 Arale 中，一个文件就是一个模块，写法遵循 SeaJS 的统一约定：
+模块系统（Module System）约定了所有模块必须遵循的基本规范。在 Arale 中，一个文件就是一个模块，写法遵循 SeaJS 的统一约定：
 
 ```js
 /* some-file.js */
@@ -35,7 +35,7 @@ define(function(require, exports, module) {
 
 ## Base 和 Widget
 
-Base 基类默认提供了 Class、Events 和 Options 支持。Widget 则是所有 UI 组件的基类，为 UI 组件提供了数据解析等工具以及生命周期管理。细节请参考：
+Base 基类默认提供了 Class、Events 和 Options 支持。Widget 则是所有 UI 组件的基类，为 UI 组件提供了数据解析等工具集以及生命周期管理。细节请参考：
 
 - [Base 使用文档](https://github.com/alipay/arale/blob/master/lib/base/README.md)
 - [Widget 使用文档](https://github.com/alipay/arale/blob/master/lib/widget/README.md)
