@@ -1,0 +1,40 @@
+
+一期规划要完成的模块有：
+
+### Infrastructure
+
+- seajs
+- base
+- widget
+
+### Utilities
+
+- jquery
+- zepto
+- cookie
+- json
+- underscore
+- mustache / handlebars
+- jasmine
+- moment
+- iframe-shim
+- flash
+- backbone
+- position
+- placeholder
+- storage
+- validator
+- console
+
+
+### Widgets
+
+- overlay
+- switchable
+- dropdown
+- calendar
+
+
+模块不多，但希望能做好做精，为二期打下基础。
+
+
