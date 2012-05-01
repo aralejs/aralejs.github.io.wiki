@@ -105,6 +105,6 @@ define(function(require, exports, module) {
 1. 职责更单一，独立性更强。Position 不需要知道 Widget 的存在，Widget 也可以换用其他类似工具组件来实现。
 
 
-## 反馈
+## 更多
 
 这里只简单说明了 Arale 2.0 的基础架构部分，更多细节，请关注各个组件的实现。
