@@ -28,7 +28,9 @@ define(function(require, exports, module) {
 });
 ```
 
-上面是模块系统的基本约定，更多细节，请参考 SeaJS 的文档：<http://seajs.org/>
+上面是模块系统的基本约定，更多细节，请参考 SeaJS 的文档：
+
+- <http://seajs.org/>
 
 
 ## Base 和 Widget
@@ -52,6 +54,7 @@ define(function(require, exports) {
     Cookie.set = function() { ... };
     Cookie.remove = function() { ... };
 });
+```
 
 如果某个工具组件需要实例化后使用，并且需要 Events, Options 等特性，则可以继承自 Base:
 
