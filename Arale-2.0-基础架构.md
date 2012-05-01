@@ -1,4 +1,3 @@
-
 Arale 2.0 的整体内容包括以下四部分：
 
 1. **Infrastructure（基础架构）。**包括模块化开发框架 SeaJS, 以及 Base 和 Widget 基类。这是整个类库的基础，能从底层保证代码的书写规范、组件的构建方式、模块的调用方式等保持整体一致性。
@@ -8,4 +7,6 @@ Arale 2.0 的整体内容包括以下四部分：
 
 
 ## 基础架构图
+
+![arale infrastructure](https://github.com/alipay/arale/blob/master/docs/assets/arale-infrastructure.png?raw=true)
 
