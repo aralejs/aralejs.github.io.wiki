@@ -13,5 +13,3 @@
 | srcNode | Widget 组件在 DOM 树中对应的节点 |
 | trigger | 触发元素 |
 | context | 表示传入的 this 对象 |
-| _this | var _this = this; |
-| $this | var $this = $(this); |
