@@ -74,4 +74,5 @@ function ready() {
 
 ## JSDoc 注释规范
 
-- 当确定需要给类、方法、属性添加标准注释时，请遵循 [JSDoc 规范](http://code.google.com/p/jsdoc-toolkit/w/list)。
+- 不推荐 JSDoc 式注释，推荐 Backbone 风格的注释。
+- 当某些代码确定需要给类、方法、属性添加标准注释时，请遵循 [JSDoc 规范](http://code.google.com/p/jsdoc-toolkit/w/list)。
