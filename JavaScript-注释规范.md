@@ -54,7 +54,6 @@ function ready() {
 ```js
 
 define(function(require, exports, module) {
-
     // 源代码
 });
 
@@ -62,7 +61,7 @@ define(function(require, exports, module) {
 
 注意点：
 
-1. 文件头不添加作者信息，是因为更推崇团队和社区参与。author 和 contributors 信息，在 GitHub 上可以清晰看出来。（注意：该条规范，仅适用于 Arale 的组件，对于业务代码，请添加上作者信息，以便在出问题时，快速找到负责人。）
+1. 文件头不添加作者信息，是因为更推崇团队和社区参与。author 和 contributors 信息，在 GitHub 上可以清晰看出来。（注意：该条规范，仅适用于 Arale 组件。对于业务代码，请添加上作者信息，以便在出问题时，快速找到负责人。）
 1. 文件最后空一行，这样可以保证 combo 合并后的源码，各个模块间层次清晰。
 
 
