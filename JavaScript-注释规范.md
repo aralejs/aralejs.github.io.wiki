@@ -40,7 +40,7 @@ init: function(selector, context, rootjQuery) {
 
 3. 有借鉴第三方代码，需要说明时：
 ```js
-// 借鉴自 https://github.com/jquery/jquery/blob/master/src/core.js
+// Inspired by https://github.com/jquery/jquery/blob/master/src/core.js
 function ready() {
     ...
 }
