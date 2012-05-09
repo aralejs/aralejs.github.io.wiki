@@ -10,7 +10,6 @@
 | options | 表示配置，与 jQuery 社区保持一致，不要用 config, opts 等 |
 | active | 表示当前，不要用 current 等 |
 | index | 表示索引，不要用 idx 等 |
-| srcNode | UI 类组件在 DOM 树中对应的节点 |
 | trigger | 触点元素 |
 | context | 表示传入的 this 对象 |
 | object | 推荐写全，不推荐简写为 o, obj 等 |
