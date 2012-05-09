@@ -10,7 +10,7 @@
 
 1. 某段代码的写法，需要注释说明 why 时：
 ```js
-// Using loop is more efficient than `rest = slice.call(arguments, 1)`
+// Using loop is more efficient than `rest = slice.call(arguments, 1)`.
 for (i = 1, len = arguments.length; i < len; i++) {
     rest[i - 1] = arguments[i];
 }
