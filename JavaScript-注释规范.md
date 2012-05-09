@@ -1,13 +1,22 @@
 ## 总原则
 
-1. **如无必要，勿增注释。**如果代码本身很清晰，就没必要增加注释。
-1. **一目了然，容易看懂。**合理的注释、空行等排版，可以给代码增加美感。
+1. **As short as possible - 如无必要，勿增注释。**尽量提高代码本身的清晰性、可读性。
+1. **As long as necessary - 如有必要，尽量详尽。**合理的注释、空行排版等，可以让代码更易阅读、更具美感。
+
+总之，目标是：**提高代码的可读性，从而提高代码的可维护性。**
 
 
 ## 什么时候需要添加注释
 
-1. 涉及较复杂的逻辑，直接看代码，很难一目了然时。
-1. 添加上注释，能让代码结构更清晰时：
+1. 某段代码的写法，需要注释说明 why 时：
+```js
+// Using loop is more efficient than `rest = slice.call(arguments, 1)`
+for (i = 1, len = arguments.length; i < len; i++) {
+    rest[i - 1] = arguments[i];
+}
+```
+
+2. 添加上注释，能让代码结构更清晰时：
 ```js
 init: function(selector, context, rootjQuery) {
     var match, elem, ret, doc;
@@ -28,7 +37,8 @@ init: function(selector, context, rootjQuery) {
      }
 }
 ```
-1. 有借鉴第三方代码，需要说明时：
+
+3. 有借鉴第三方代码，需要说明时：
 ```js
 // 借鉴自 https://github.com/jquery/jquery/blob/master/src/core.js
 function ready() {
@@ -37,42 +47,36 @@ function ready() {
 ```
 
 
-## 文件注释
+## 文件起始处的约定
 
-每个源码文件的开头，推荐写上作者名称，比如：
-
-```js
-/* @author 玉伯 <lifesinger@gmail.com> */
-```
-
-如果某个模块最初不是你开发，但后续做出了大量贡献时，可以添加到 `contributors` 上：
+每个源码文件的开头，保留为空：
 
 ```js
-/**
- * @author 玉伯 <lifesinger@gmail.com>
- * @contributors John Resig <jresig@gmail.com> 
- */
+
+define(function(require, exports, module) {
+
+    // 源代码
+});
+
 ```
 
-有多个 `author` 或 `contributors` 时，用逗号和空格分隔就好：
-
-```js
-/**
- * @contributors John Resig <jresig@gmail.com>, 玉伯 <lifesinger@gmail.com>
- */
-```
-
+最后空一行，这样可以保证 combo 合并后的源码，各个模块间层次清晰。
 
 
 ##  注释书写规范
 
-1. 尽量用中文，除非用英文才能更清晰的表达出来。
-1. 含有中文注释时，标点符号用中文全角。
+1. 源码中的注释，推荐用英文。
+1. 含有中文时，标点符号用中文全角。
 1. 中英文夹杂时，英文与中文之间要用一个空格分开。
 1. 注释标识符与注释内容要用一个空格分开：`// 注释` 与 `/* 注释 */`。
 
 
-## JSDoc 注释规范
+## JSDoc 注释
 
 - 不推荐 JSDoc 式注释，推荐 Backbone 风格的注释。
-- 当某些代码确定需要给类、方法、属性添加标准注释时，请遵循 [JSDoc 规范](http://code.google.com/p/jsdoc-toolkit/w/list)。
+- API 请通过 README 等文档表达清楚。
+
+
+## 相关讨论
+
+- [编码与文档风格讨论](https://github.com/alipay/arale/issues/36)
