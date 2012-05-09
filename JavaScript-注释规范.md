@@ -21,17 +21,17 @@ for (i = 1, len = arguments.length; i < len; i++) {
 init: function(selector, context, rootjQuery) {
     var match, elem, ret, doc;
 
-    // 处理 $(""), $(null) 与 $(undefined)
+    // Handle $(""), $(null), or $(undefined)
     if ( !selector ) {
         ...
     }
 
-    // 处理 $(DOMElement)
+    // Handle $(DOMElement)
     if ( selector.nodeType ) {
         ...
     }
 
-    // 处理 $('String')
+    // The body element only exists once, optimize finding it
     if ( typeof selector === "string" ) {
         ...
      }
