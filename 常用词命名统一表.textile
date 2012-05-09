@@ -14,3 +14,4 @@
 | context | 表示传入的 this 对象 |
 | object | 推荐写全，不推荐简写为 o, obj 等 |
 | element | 推荐写全，不推荐简写为 el, elem 等 |
+| len | length 的缩写 |
