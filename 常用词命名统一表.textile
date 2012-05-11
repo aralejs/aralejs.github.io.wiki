@@ -16,5 +16,10 @@
 | context | 表示传入的 this 对象 |
 | object | 推荐写全，不推荐简写为 o, obj 等 |
 | element | 推荐写全，不推荐简写为 el, elem 等 |
-| length | length 的缩写 |
+| length | 不要写成 len, l |
 | prev | previous 的缩写 |
+| index | 不能写成 idx |
+| constructor | 不能写成 ctor |
+| easing | 表示动画平滑函数 |
+| min | minimize 的缩写 |
+| max | maximize 的缩写 |
