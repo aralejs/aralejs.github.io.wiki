@@ -17,3 +17,4 @@
 | object | 推荐写全，不推荐简写为 o, obj 等 |
 | element | 推荐写全，不推荐简写为 el, elem 等 |
 | length | length 的缩写 |
+| prev | previous 的缩写 |
