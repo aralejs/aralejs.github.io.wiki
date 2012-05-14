@@ -108,3 +108,8 @@ define(function(require, exports, module) {
 ## 更多
 
 这里只简单说明了 Arale 2.0 的基础架构部分，更多细节，请关注各个组件的实现。
+
+
+## 相关讨论
+
+ - [前端研发模式的思考](https://github.com/alipay/arale/issues/50)
