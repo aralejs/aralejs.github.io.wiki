@@ -24,4 +24,4 @@
 | min | minimize 的缩写 |
 | max | maximize 的缩写 |
 | DOM | 不要写成 dom, Dom |
-| tpl | 使用 tpl 表示 HTML 模版 |
+| tpl | 使用 tpl 表示模版 |
