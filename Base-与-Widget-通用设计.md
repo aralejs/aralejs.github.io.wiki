@@ -5,13 +5,13 @@
 
 在 Arale 中，如果一个对象 object 是 Base 的实例，则该对象上含有以下几种类型成员（members）：
 
-1. `this.options` - 实例初始化时的选项，比如 classPrefix、shim 等。`options` 选项只读不写，读取时用 `this.options.classPrefix` 来获取。
+1. `this.options` - 实例初始化时的选项，比如 `classPrefix`、`shim` 等。`options` 选项只读不写，读取时用 `this.options.classPrefix` 来获取。
 
-2. `this.attrs` - 与实例状态相关的属性，比如 width、height、title 等。`attrs` 属性可读可写，通过 `this.get('width')` 来获取属性值，通过 `this.set('width', 200)` 来设置属性值。设置属性值后，会自动触发 `change:attrName` 事件。对于设计良好的组件来说，属性在改变后，会实时反映到实例状态上。
+2. `this.attrs` - 与实例状态相关的属性，比如 `width`、`height`、`title` 等。`attrs` 属性可读可写，通过 `this.get('width')` 来获取属性值，通过 `this.set('width', 200)` 来设置属性值。设置属性值后，会自动触发 `change:attrName` 事件。对于设计良好的组件来说，属性在改变后，会实时反映到实例状态上。
 
-3. `properties` - 直接添加在实例上的变量，比如 this.element 等。一个实例上拥有哪些 properties，由组件设计者决定。建议越少越好，如无必要，不要暴露给普通用户。
+3. `properties` - 直接添加在实例上的变量，比如 `this.element` 等。一个实例上拥有哪些 `properties`，由组件设计者决定。建议越少越好，如无必要，不要暴露给普通用户。
 
-4. `methods` - 直接添加在实例上的方法，比如 this.show() 等。
+4. `methods` - 直接添加在实例上的方法，比如 `this.show()` 等。
 
 对于 `properties` 和 `methods`，如果命名以下划线开头，表示是私有变量，仅供内部使用。
 
@@ -35,4 +35,4 @@ var object = new SomeClass({
 });
 ```
 
-在 Base 的 initialize 方法中，已经对 options 和 attrs 配置做了处理，在 Widget 的 initialize 方法中，则进一步对 this.element 等 properties 做了处理。
+在 Base 的 `initialize` 方法中，已经对 options 和 attrs 配置做了处理，在 Widget 的 `initialize` 方法中，则进一步对 `this.element` 等 properties 做了处理。
