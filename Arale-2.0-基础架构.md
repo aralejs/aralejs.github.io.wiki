@@ -56,7 +56,7 @@ define(function(require, exports) {
 });
 ```
 
-如果某个工具组件需要实例化后使用，并且需要 Events, Options 等特性，则可以继承自 Base:
+如果某个工具组件需要实例化后使用，并且需要 Events, Attrs, Options 等特性，则可以继承自 Base:
 
 ```js
 /* DataLazyload.js */
@@ -65,6 +65,7 @@ define(function(require, exports, module) {
 
     var DataLazyload = Base.extend({
         options: { ... },
+        attrs: { ... },
         initialize: ...,
         load: ...
     });
@@ -78,7 +79,7 @@ define(function(require, exports, module) {
 
 ## Widgets
 
-在 Arale 2.0 里，所有自主研发的 UI 类组件都将继承自 `Widget` 基类。实现 UI 类组件时，除了 Events 和 Options 是采用混入（mix-in）的方式，其他外部组件提供的功能，都将采用组合的方式来调用。我们提倡：**优先使用组合，其次是混入，最后才是继承。** 比如：
+在 Arale 2.0 里，所有自主研发的 UI 类组件都将继承自 `Widget` 基类。实现 UI 类组件时，除了 Events, Attrs 和 Options 是采用混入（mix-in）的方式，其他外部组件提供的功能，都将采用组合的方式来调用。我们提倡：**优先使用组合，其次是混入，最后才是继承。** 比如：
 
 ```js
 /* overlay.js */
@@ -88,6 +89,7 @@ define(function(require, exports, module) {
 
     var Overlay = Widget.extend({
         options: { ... },
+        attrs: { ... },
         initialize: ...,
         center: function() {
             Position.center(this.srcNode); // 纯组合使用关系
