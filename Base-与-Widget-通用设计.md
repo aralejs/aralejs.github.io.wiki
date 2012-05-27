@@ -3,7 +3,7 @@
 
 ## 实例成员
 
-在 Arale 中，如果一个对象 object 是 Base 的实例，则该对象上含有以下几种类型的成员（members）：
+在 Arale 中，如果一个对象 object 是 Base 的实例，则该对象上含有以下几种类型成员（members）：
 
 1. `this.options` - 实例初始化时的选项，比如 classPrefix、shim 等。`options` 选项只读不写，读取时用 `this.options.classPrefix` 来获取。
 
