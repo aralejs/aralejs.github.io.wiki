@@ -1,4 +1,4 @@
-# 组件通用设计
+# Base 与 Widget 通用设计
 
 
 ## 实例成员
@@ -22,7 +22,6 @@
 
 ```js
 var SomeClass = Base.extend({...});
-
 var object = new SomeClass(config);
 ```
 
@@ -37,4 +36,3 @@ var object = new SomeClass({
 ```
 
 在 Base 的 initialize 方法中，已经对 options 和 attrs 配置做了处理，在 Widget 的 initialize 方法中，则进一步对 this.element 等 properties 做了处理。
-
