@@ -1,7 +1,7 @@
 # Base 与 Widget 通用约定
 
 
-## 实例成员
+## 实例成员的类型
 
 在 Arale 中，如果一个对象 object 是 Base 的实例，则该对象上含有以下几种类型成员（members）：
 
@@ -35,7 +35,7 @@ var object = new SomeClass({
 ```
 
 
-## 成员命名
+## 成员的命名与访问性约定
 
 1. 能 private 的还是尽量 private. 方式是将方法静态化，需要 this 上的属性时，作为参数传入。
 1. 如果属性和方法不好 private 化，则用下划线开头开表示 private 性质。
