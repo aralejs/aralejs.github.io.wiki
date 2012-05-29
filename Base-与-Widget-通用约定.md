@@ -1,4 +1,4 @@
-# Base 与 Widget 通用设计
+# Base 与 Widget 通用约定
 
 
 ## 实例成员
@@ -33,3 +33,11 @@ var object = new SomeClass({
     onChangeTitle: fn  // 等价 object.on('change:title', fn)
 });
 ```
+
+
+## 成员命名
+
+1. 能 private 的还是尽量 private. 方式是将方法静态化，需要 this 上的属性时，作为参数传入。
+1. 如果属性和方法不好 private 化，则用下划线开头开表示 private 性质。
+1. 其他的都是 public api。
+
