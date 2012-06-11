@@ -25,3 +25,5 @@
 | max | maximize 的缩写 |
 | DOM | 不要写成 dom, Dom |
 | .tpl | 使用 tpl 后缀表示模版 |
+| btn | button 的缩写 |
+
