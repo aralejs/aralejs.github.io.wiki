@@ -41,3 +41,8 @@ var object = new SomeClass({
 1. 如果属性和方法不好 private 化，则用下划线开头开表示 private 性质。
 1. 其他的都是 public api。
 
+
+## classPrefix 的约定
+
+参加这里的讨论：<https://github.com/alipay/arale/issues/135>
+
