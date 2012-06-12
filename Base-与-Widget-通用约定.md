@@ -44,5 +44,5 @@ var object = new SomeClass({
 
 ## classPrefix 的约定
 
-参加这里的讨论：<https://github.com/alipay/arale/issues/135>
+参考这里的讨论：<https://github.com/alipay/arale/issues/135>
 
