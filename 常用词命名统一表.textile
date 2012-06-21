@@ -18,7 +18,6 @@
 | element | 推荐写全，不推荐简写为 el, elem 等 |
 | length | 不要写成 len, l |
 | prev | previous 的缩写 |
-| index | 不能写成 idx |
 | constructor | 不能写成 ctor |
 | easing | 表示动画平滑函数 |
 | min | minimize 的缩写 |
