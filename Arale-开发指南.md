@@ -47,13 +47,15 @@ $ spm init
 
 ### 修改 [package.json](https://github.com/seajs/spm/wiki/package.json)
 
-主要修改 `dependencies`，为所依赖组件以及版本，这个参数在开发过程中需要。
+`dependencies` 需要添加所依赖的组件以及版本，这个参数在开发过程中需要。
+
+其他参数可根据[文件](https://github.com/seajs/spm/wiki/package.json)修改。
 
 ### 开发 demo
 
 demo 文件为 `examples/index.md`，通过 nico 生成 html 文件。
 
-页面写 js 用下面的方式，会同时生成源码和转义后的代码
+在 demo 页面写 js 可用下面的方式，会同时生成源码和转义后的代码
 
 ```
   ```javascript
@@ -65,4 +67,8 @@ demo 文件为 `examples/index.md`，通过 nico 生成 html 文件。
 
 ### 使用 nico 进行开发
 
-  
+nico 可启动本地服务，通过 127.0.0.1:8000 访问。每次代码修复浏览器会自动刷新（这个很爽）
+
+```
+$ nico server
+```
