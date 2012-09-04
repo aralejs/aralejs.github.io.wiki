@@ -19,7 +19,7 @@ var Overlay = Widget.extend({
 模版
 
 ```html
-<div class="{{classPrefix}}  {{classPrefix}}-focused">
+<div class="{{classPrefix}} {{classPrefix}}-focused">
   <div class="{{classPrefix}}-header"></div>
   <div class="{{classPrefix}}-content"></div>
   <div class="{{classPrefix}}-footer"></div>
@@ -64,8 +64,6 @@ new Overlay({
 </div>
 ```
 
-_ff_
-
 ```javascript
 new Overlay({
   element: $('#overlay')
@@ -79,8 +77,39 @@ new Overlay({
 
 ## 备选方案
 
-相对方案一写法会简单些，
+备选方案采用在根节点增加一个样式的方式，而不修改模版的 class。
 
+这种方式下，组件模版的样式是写死的，不需要额外的处理。如果要自定义样式，可指定 className 来覆盖原来的样式。
 
+模版
 
-## 比较
+```html
+<div class="ui-overlay ui-overlay-focused">
+  <div class="ui-overlay-header"></div>
+  <div class="ui-overlay-content"></div>
+  <div class="ui-overlay-footer"></div>
+</div>
+```
+
+```javascript
+new Overlay({
+  className: 'custom'
+})
+```
+
+css
+
+```css
+.ui-overlay .ui-overlay-header {}
+.ui-overlay .ui-overlay-content {}
+.ui-overlay .ui-overlay-footer {}
+.custom .ui-overlay-header {}
+```
+
+注意：
+
+1. className 由 widget 提供，所以组件不用增加此参数。
+2. 写 css 的时候要注意使用命名空间，防止命名冲突
+
+- 好处：皮肤自定义，由用户决定，不想用默认皮肤时，不引入就好，直接用默认的 class 重写一套就好，如果要复用，则引入默认的皮肤，再写需要覆盖的部分就好。
+- 坏处：1）如果一个页面有同一个组件的多套皮肤，容易引起冲突（因此在实现时，都可能走捷径采取了覆盖默认 class 的策略）。
