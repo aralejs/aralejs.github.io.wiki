@@ -54,9 +54,25 @@ new Overlay({
 .ui-overlay2-focused .ui-overlay-content {}
 ```
 
+如果不使用模版，使用者可直接传 DOM元素，这样就不用设置 `classPrefix`。
+
+```html
+<div id="overlay" class="ui-overlay3  ui-overlay3-focused">
+  <div class="ui-overlay3-header"></div>
+  <div class="ui-overlay3-content"></div>
+  <div class="ui-overlay3-footer"></div>
+</div>
+```
+
+```javascript
+new Overlay({
+  element: $('#overlay)
+});
+```
+
+此方案跟样式的整体方案相关，支付宝的样式架构为一个样式池，所有的样式组件都对应一个唯一的 id，为了页面上不冲突允许代码适量冗余，所以 classPrefix 是对应这个 id 的。
 
 
-因为支付宝样式架构的关系，所以 arale 会选择此方案。
 
 ## 备选方案
 
