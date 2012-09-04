@@ -81,8 +81,6 @@ new Overlay({
 
 这种方式下，组件模版的样式是写死的，不需要额外的处理。如果要自定义样式，可指定 className 来覆盖原来的样式。
 
-模版
-
 ```html
 <div class="ui-overlay ui-overlay-focused">
   <div class="ui-overlay-header"></div>
@@ -96,8 +94,6 @@ new Overlay({
   className: 'custom'
 })
 ```
-
-css
 
 ```css
 .ui-overlay .ui-overlay-header {}
