@@ -64,9 +64,11 @@ new Overlay({
 </div>
 ```
 
+_ff_
+
 ```javascript
 new Overlay({
-  element: $('#overlay)
+  element: $('#overlay')
 });
 ```
 
@@ -76,5 +78,9 @@ new Overlay({
 - 坏处：模板写起来比较麻烦，要注意传 `classPrefix`；无法复用任何已有皮肤的样式，必须全新写。
 
 ## 备选方案
+
+相对方案一写法会简单些，
+
+
 
 ## 比较
