@@ -4,7 +4,7 @@ arale 的 UI 组件使用模版机制，代码有一套默认的模版，如果�
 
 ## 方案
 
-采用更换前缀的方式来支持自定义样式，组件需要有一个约定的属性 `classPrefix` 来定义样式的前缀。
+采用更换前缀的方式来支持自定义样式，组件需要有一个约定的属性 `classPrefix` 来定义样式的前缀，此属性要由组件开发者添加。
 
 组件
 
@@ -36,9 +36,27 @@ var Overlay = Widget.extend({
 .ui-overlay-focused .ui-overlay-content {}
 ```
 
-原因：
+组件开发者需要注意的是：**每次渲染模版的时候 model 上都要有 classPrefix，尤其是重复渲染的时候**。
 
-- 
+如果要使用自定义样式，在实例化时只需要指定 `classPrefix: 'ui-overlay2'`，将样式的前缀也改成 ui-overlay2。
+
+```javascript
+new Overlay({
+  classPrefix: 'ui-overlay2'
+})
+```
+
+```css
+.ui-overlay2 {}
+.ui-overlay2-header {}
+.ui-overlay2-content {}
+.ui-overlay2-footer {}
+.ui-overlay2-focused .ui-overlay-content {}
+```
+
+
+
+因为支付宝样式架构的关系，所以 arale 会选择此方案。
 
 ## 备选方案
 
