@@ -20,9 +20,9 @@ var Overlay = Widget.extend({
 
 ```html
 <div class="{{classPrefix}}  {{classPrefix}}-focused">
-    <div class="{{classPrefix}}-header"></div>
-    <div class="{{classPrefix}}-content"></div>
-    <div class="{{classPrefix}}-footer"></div>
+  <div class="{{classPrefix}}-header"></div>
+  <div class="{{classPrefix}}-content"></div>
+  <div class="{{classPrefix}}-footer"></div>
 </div>
 ```
 
