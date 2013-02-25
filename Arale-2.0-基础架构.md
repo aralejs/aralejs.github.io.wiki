@@ -8,7 +8,7 @@ Arale 2.0 的整体内容包括四部分：
 
 ## 基础架构图
 
-![arale infrastructure](https://github.com/alipay/arale/blob/master/docs/assets/arale-infrastructure.png?raw=true)
+![arale infrastructure](https://github.com/aralejs/aralejs.org/blob/master/docs/assets/arale-infrastructure.png?raw=true)
 
 无箭头的连接线表示组合关系，有箭头的表示继承。
 
@@ -37,8 +37,8 @@ define(function(require, exports, module) {
 
 Base 基类默认提供了 Class、Events 和 Options 支持。Widget 则是所有 UI 组件的基类，为 UI 组件提供了数据解析等工具集以及生命周期管理。细节请参考：
 
-- [Base 使用文档](https://github.com/alipay/arale/blob/master/lib/base/README.md)
-- [Widget 使用文档](https://github.com/alipay/arale/blob/master/lib/widget/README.md)
+- [Base 使用文档](http://aralejs.org/base/)
+- [Widget 使用文档](http://aralejs.org/widget/)
 
 
 ## Utilities
@@ -114,4 +114,4 @@ define(function(require, exports, module) {
 
 ## 相关讨论
 
- - [前端研发模式的思考](https://github.com/alipay/arale/issues/50)
+ - [前端研发模式的思考](https://github.com/aralejs/aralejs.org/issues/50)
