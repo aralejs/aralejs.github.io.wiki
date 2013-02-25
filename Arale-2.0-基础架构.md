@@ -6,9 +6,9 @@ Arale 2.0 的整体内容包括四部分：
 1. **Developer Tools（开发者工具）。**这一块很重要，包括 spm, gjslint, docs-build 等工具。只有通过工具，与整个前端平台打通，才能实现前端的体系化。
 
 
-## 基础架构图(图暂时找不到了)
+## 基础架构图
 
-![arale infrastructure](https://github.com/aralejs/aralejs.org/blob/master/docs/assets/arale-infrastructure.png?raw=true)
+![arale infrastructure](https://github.com/alipay/arale/blob/master/docs/assets/arale-infrastructure.png?raw=true)
 
 无箭头的连接线表示组合关系，有箭头的表示继承。
 
