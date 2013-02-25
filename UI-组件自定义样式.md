@@ -1,6 +1,6 @@
 arale 的 UI 组件使用模版机制，代码有一套默认的模版，如果使用者想要修改模版样式我们提供了以下方案
 
-> 方案来源于讨论 [#135](https://github.com/aralejs/aralejs.org/issues/135)
+> 方案来源于讨论 [#135](https://github.com/alipay/arale/issues/135)
 
 ## 方案
 
