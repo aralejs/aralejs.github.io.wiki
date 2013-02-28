@@ -60,7 +60,8 @@ demo 文件为 `examples/index.md`，通过 nico 生成 html 文件。
 在 demo 页面写 js 可用下面的方式，会同时生成源码和转义后的代码
 
 ```
-  ````javascript
+  ````
+  javascript
   seajs.use('../src/xxx', function(xxx) {
 
   })
