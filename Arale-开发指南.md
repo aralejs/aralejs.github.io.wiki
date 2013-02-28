@@ -5,7 +5,7 @@
 spm 为包管理工具，可提供打包，部署的功能。
 
 ```
-$ sudo npm install spm -g
+$ npm install spm -g
 ```
 
 若要使用最新的 spm 开发版，由于还未提交到 npm 上，所以可以使用源码安装
@@ -28,7 +28,7 @@ $ spm -v
 nico 为 arale 的文档工具，也可以在调试时使用。
 
 ```
-$ npm install socket.io -g
+$ npm install nico -g
 ```
 
 ## 初始化组件
