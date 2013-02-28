@@ -4,19 +4,23 @@
 
 spm 为包管理工具，可提供打包，部署的功能。
 
-使用最新的 spm，由于还未提交到 npm 上，所以使用源码安装
+```
+$ sudo npm install spm -g
+```
+
+若要使用最新的 spm 开发版，由于还未提交到 npm 上，所以可以使用源码安装
 
 ```
 $ git clone https://github.com/spmjs/spm.git
 $ cd spm
-$ sudo npm install ./ -g
+$ sudo npm install -g
 ```
 
 安装完成后查看版本
 
 ```
 $ spm -v
-v0.8.0-dev
+1.6.0
 ```
 
 ### 安装 nico
@@ -68,5 +72,5 @@ demo 文件为 `examples/index.md`，通过 nico 生成 html 文件。
 nico 可启动本地服务，通过 127.0.0.1:8000 访问。每次代码修复浏览器会自动刷新（这个很爽）
 
 ```
-$ nico server
+$ make watch
 ```
