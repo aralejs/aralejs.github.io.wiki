@@ -54,7 +54,7 @@ Arale 2.0 是支付宝公司的新一代前端基础类库。这份文档将阐�
 
 ## 支付宝前端基础技术体系图
 
-![支付宝前端基础技术体系图](/alipay/arale/blob/master/docs/assets/arale-ecosystem.png?raw=true)
+![支付宝前端基础技术体系图](https://raw.github.com/DerekNing/arale/master/docs/assets/arale-ecosystem.png)
 
 Arale 2.0 有广义和狭义之分。广义指上图中的整套解决方案；狭义指支付宝前端基础类库，这是我们目前正在做的。
 
