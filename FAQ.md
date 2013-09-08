@@ -4,7 +4,7 @@
 
 阿拉蕾（Arale）是一个卡通人物，由日本著名漫画家岛山明创造。
 
-![arale logo](/alipay/arale/raw/master/docs/assets/arale-logo.jpg)
+![arale logo](http://zoomq.qiniudn.com/ZQScrapBook/ZqFLOSS/data/20120803011346/arale-logo.jpg)
 
 阿拉蕾喜欢做疯狂的事，比如将月亮打碎、将地球劈成两半。阿拉蕾爱闯祸，喜欢做一堆乱七八糟的事。阿拉蕾崇尚自然，阿拉蕾喜欢生活在所有生物共存平等的企鹅岛。我们都喜欢阿拉蕾。
 
