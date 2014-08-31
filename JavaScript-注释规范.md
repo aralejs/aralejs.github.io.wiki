@@ -82,4 +82,4 @@ define(function(require, exports, module) {
 
 ## 相关讨论
 
-- [编码与文档风格讨论](https://github.com/alipay/arale/issues/36)
+- [编码与文档风格讨论](https://github.com/aralejs/aralejs.org/issues/36)
